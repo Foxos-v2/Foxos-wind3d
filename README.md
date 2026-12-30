@@ -20,13 +20,11 @@ Upstream: https://gitlab.winehq.org/wine/wine
 
 ## 包结构
 
-以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。
+以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。表格中的 `<br>` 表示换行。
 
 | 适用版本 | 目录与文件 |
 | --- | --- |
-| 7.21, 8.0.2, 8.20, 9.0 | 根目录: `system32`, `syswow64`  
-`system32`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll`  
-`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll` |
+| 7.21, 8.0.2, 8.20, 9.0 | `system32`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll`<br>`syswow64`: `d3d10.dll`, `d3d10_1.dll`, `d3d10core.dll`, `d3d11.dll`, `d3d8.dll`, `d3d9.dll`, `ddraw.dll`, `dxgi.dll`, `wined3d.dll` |
 
 ## 上游与后续更新
 
