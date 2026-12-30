@@ -11,6 +11,8 @@ Upstream: https://gitlab.winehq.org/wine/wine
 
 这些是预编译输出包，不含源码、补丁或构建脚本。上传后以 Release 资产保存，不进入 Git 文件树。
 
+目标环境：**FoxOS glibc 版**（不是 bionic）。
+
 | 文件 | 版本 | 大小（字节） | SHA-256 |
 | --- | --- | ---: | --- |
 | [wined3d-7.21.tar.gz](https://github.com/Foxos-v2/Foxos-wind3d/releases/download/wined3d-packages/wined3d-7.21.tar.gz) | 7.21 | 4,210,764 | `9da8a5ae5209ea0a3455686e78f8371a41d856186c7871cba5d676f27382feeb` |
